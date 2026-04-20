@@ -1,0 +1,60 @@
+{
+  "data": [
+    {
+      "id": "concepts",
+      "label": "Campos",
+      "elements": [
+        {
+          "id": "dimension",
+          "label": "Dimensão (Obra)",
+          "type": "DIMENSION",
+          "options": { "min": 1, "max": 1 }
+        },
+        {
+          "id": "metric_pago",
+          "label": "Pago",
+          "type": "METRIC",
+          "options": { "min": 1, "max": 1 }
+        },
+        {
+          "id": "metric_recebido",
+          "label": "Recebido",
+          "type": "METRIC",
+          "options": { "min": 1, "max": 1 }
+        },
+        {
+          "id": "metric_nao_pago",
+          "label": "Não Pago",
+          "type": "METRIC",
+          "options": { "min": 1, "max": 1 }
+        },
+        {
+          "id": "metric_orcamento",
+          "label": "Orçamento",
+          "type": "METRIC",
+          "options": { "min": 1, "max": 1 }
+        }
+      ]
+    }
+  ],
+  "style": [
+    {
+      "id": "background_style",
+      "label": "Cor de Fundo",
+      "elements": [
+        {
+          "id": "bg_color_choice",
+          "label": "Status da Obra",
+          "type": "SELECT_SINGLE",
+          "defaultValue": "neutral",
+          "options": [
+            { "label": "🟢 Verde (No prazo)", "value": "green" },
+            { "label": "🟡 Amarelo (Atenção)", "value": "yellow" },
+            { "label": "🔴 Vermelho (Crítico)", "value": "red" },
+            { "label": "⬛ Neutro (Padrão)", "value": "neutral" }
+          ]
+        }
+      ]
+    }
+  ]
+}
